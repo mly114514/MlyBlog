@@ -1,0 +1,66 @@
+PS D:\桌面\python_cpp\MlyBlog> pnpm build
+
+> firefly@6.14.3 build D:\桌面\python_cpp\MlyBlog
+> node scripts/generate-icons.js && npx tsx scripts/generate-lqips.ts && astro build && npx tsx scripts/subset-fonts.ts && pagefind --site dist
+
+🔍 扫描源文件中的图标使用...
+
+📁 找到 21 个源文件
+
+🎨 发现 21 个不同的图标:
+
+   fa7-solid: 3 个图标
+   material-symbols: 16 个图标
+   mdi: 1 个图标
+   svg-spinners: 1 个图标
+
+✅ 成功加载 21 个图标
+
+📝 已生成: D:\桌面\python_cpp\MlyBlog\src\constants\icons.ts
+📦 文件大小: 12.00 KB
+
+Loaded 30 existing entries from src/constants/lqips.json
+Found 30 images, 0 new to process.
+
+Done! Processed 0/0 new images. Total: 30. Output: src/constants/lqips.json
+15:59:20 [content] Syncing content
+15:59:20 [content] Synced content
+15:59:20 [types] Generated 925ms
+15:59:20 [build] output: "static"
+15:59:20 [build] mode: "static"
+15:59:20 [build] directory: D:\桌面\python_cpp\MlyBlog\dist\
+15:59:20 [build] Collecting build info...
+15:59:20 [build] ✓ Completed in 1.44s.
+15:59:20 [build] Building static entrypoints...
+15:59:31 [ERROR] [vite] ✗ Build failed in 10.59s
+[CannotFetchFontFile] An error occurred while fetching the font file from https://cdn.jsdelivr.net/fontsource/fonts/zen-maru-gothic@latest/latin-300-normal.woff2.
+  Error reference:
+    https://docs.astro.build/en/reference/errors/cannot-fetch-font-file/
+  Location:
+    D:\桌面\python_cpp\MlyBlog\node_modules\.pnpm\astro@7.0.7_@astrojs+markdown-remark@7.2.1_@emnapi+core@1.11.1_@emnapi+runtime@1.11.1_@types+_lfpp6vdjdxmryukgqzqgxi3rxq\node_modules\astro\dist\assets\fonts\infra\cached-font-fetcher.js:37:15
+  Stack trace:
+    at file:///D:/%E6%A1%8C%E9%9D%A2/python_cpp/MlyBlog/node_modules/.pnpm/astro@7.0.7_@astrojs+markdown-remark@7.2.1_@emnapi+core@1.11.1_@emnapi+runtime@1.11.1_@types+_lfpp6vdjdxmryukgqzqgxi3rxq/node_modules/astro/dist/assets/fonts/infra/cached-font-fetcher.js:37:15
+    at async #cache (file:///D:/%E6%A1%8C%E9%9D%A2/python_cpp/MlyBlog/node_modules/.pnpm/astro@7.0.7_@astrojs+markdown-remark@7.2.1_@emnapi+core@1.11.1_@emnapi+runtime@1.11.1_@types+_lfpp6vdjdxmryukgqzqgxi3rxq/node_modules/astro/dist/assets/fonts/infra/cached-font-fetcher.js:21:18)
+    at async CapsizeFontMetricsResolver.getMetrics (file:///D:/%E6%A1%8C%E9%9D%A2/python_cpp/MlyBlog/node_modules/.pnpm/astro@7.0.7_@astrojs+markdown-remark@7.2.1_@emnapi+core@1.11.1_@emnapi+runtime@1.11.1_@types+_lfpp6vdjdxmryukgqzqgxi3rxq/node_modules/astro/dist/assets/fonts/infra/capsize-font-metrics-resolver.js:37:24)
+    at async collectComponentData (file:///D:/%E6%A1%8C%E9%9D%A2/python_cpp/MlyBlog/node_modules/.pnpm/astro@7.0.7_@astrojs+markdown-remark@7.2.1_@emnapi+core@1.11.1_@emnapi+runtime@1.11.1_@types+_lfpp6vdjdxmryukgqzqgxi3rxq/node_modules/astro/dist/assets/fonts/core/collect-component-data.js:29:96)
+    at async plugin (file:///D:/%E6%A1%8C%E9%9D%A2/python_cpp/MlyBlog/node_modules/.pnpm/rolldown@1.1.2/node_modules/rolldown/dist/shared/bindingify-input-options-AEyVBGgK.mjs:1069:4)
+      at node:internal/deps/undici/undici:15141:13
+      at async file:///D:/%E6%A1%8C%E9%9D%A2/python_cpp/MlyBlog/node_modules/.pnpm/astro@7.0.7_@astrojs+markdown-remark@7.2.1_@emnapi+core@1.11.1_@emnapi+runtime@1.11.1_@types+_lfpp6vdjdxmryukgqzqgxi3rxq/node_modules/astro/dist/assets/fonts/infra/cached-font-fetcher.js:31:26
+      at async CachedFontFetcher.fetch (file:///D:/%E6%A1%8C%E9%9D%A2/python_cpp/MlyBlog/node_modules/.pnpm/astro@7.0.7_@astrojs+markdown-remark@7.2.1_@emnapi+core@1.11.1_@emnapi+runtime@1.11.1_@types+_lfpp6vdjdxmryukgqzqgxi3rxq/node_modules/astro/dist/assets/fonts/infra/cached-font-fetcher.js:26:12)
+      at async optimizeFallbacks (file:///D:/%E6%A1%8C%E9%9D%A2/python_cpp/MlyBlog/node_modules/.pnpm/astro@7.0.7_@astrojs+markdown-remark@7.2.1_@emnapi+core@1.11.1_@emnapi+runtime@1.11.1_@types+_lfpp6vdjdxmryukgqzqgxi3rxq/node_modules/astro/dist/assets/fonts/core/optimize-fallbacks.js:56:21)
+      at async PluginContextImpl.buildStart (file:///D:/%E6%A1%8C%E9%9D%A2/python_cpp/MlyBlog/node_modules/.pnpm/astro@7.0.7_@astrojs+markdown-remark@7.2.1_@emnapi+core@1.11.1_@emnapi+runtime@1.11.1_@types+_lfpp6vdjdxmryukgqzqgxi3rxq/node_modules/astro/dist/assets/fonts/vite-plugin-fonts.js:145:36)
+        at onConnectTimeout (node:internal/deps/undici/undici:2754:28)
+        at process.processImmediate (node:internal/timers:484:21)
+    at unwrapBindingResult (file:///D:/%E6%A1%8C%E9%9D%A2/python_cpp/MlyBlog/node_modules/.pnpm/rolldown@1.1.2/node_modules/rolldown/dist/shared/error-T-E9reEy.mjs:18:128)
+    at async buildEnvironment (file:///D:/%E6%A1%8C%E9%9D%A2/python_cpp/MlyBlog/node_modules/.pnpm/vite@8.1.0_@types+node@25.9.1_esbuild@0.28.1_jiti@2.7.0_stylus@0.64.0_terser@5.46.0_tsx@4.23.0_yaml@2.9.0/node_modules/vite/dist/node/chunks/node.js:32575:66)
+    at async Object.buildApp (file:///D:/%E6%A1%8C%E9%9D%A2/python_cpp/MlyBlog/node_modules/.pnpm/astro@7.0.7_@astrojs+markdown-remark@7.2.1_@emnapi+core@1.11.1_@emnapi+runtime@1.11.1_@types+_lfpp6vdjdxmryukgqzqgxi3rxq/node_modules/astro/dist/core/build/static-build.js:153:31)
+    at async buildEnvironments (file:///D:/%E6%A1%8C%E9%9D%A2/python_cpp/MlyBlog/node_modules/.pnpm/astro@7.0.7_@astrojs+markdown-remark@7.2.1_@emnapi+core@1.11.1_@emnapi+runtime@1.11.1_@types+_lfpp6vdjdxmryukgqzqgxi3rxq/node_modules/astro/dist/core/build/static-build.js:196:3)
+    at async AstroBuilder.build (file:///D:/%E6%A1%8C%E9%9D%A2/python_cpp/MlyBlog/node_modules/.pnpm/astro@7.0.7_@astrojs+markdown-remark@7.2.1_@emnapi+core@1.11.1_@emnapi+runtime@1.11.1_@types+_lfpp6vdjdxmryukgqzqgxi3rxq/node_modules/astro/dist/core/build/index.js:155:5)
+  Caused by:
+  fetch failed
+    at node:internal/deps/undici/undici:15141:13
+    at async file:///D:/%E6%A1%8C%E9%9D%A2/python_cpp/MlyBlog/node_modules/.pnpm/astro@7.0.7_@astrojs+markdown-remark@7.2.1_@emnapi+core@1.11.1_@emnapi+runtime@1.11.1_@types+_lfpp6vdjdxmryukgqzqgxi3rxq/node_modules/astro/dist/assets/fonts/infra/cached-font-fetcher.js:31:26
+    at async CachedFontFetcher.fetch (file:///D:/%E6%A1%8C%E9%9D%A2/python_cpp/MlyBlog/node_modules/.pnpm/astro@7.0.7_@astrojs+markdown-remark@7.2.1_@emnapi+core@1.11.1_@emnapi+runtime@1.11.1_@types+_lfpp6vdjdxmryukgqzqgxi3rxq/node_modules/astro/dist/assets/fonts/infra/cached-font-fetcher.js:26:12)
+    at async optimizeFallbacks (file:///D:/%E6%A1%8C%E9%9D%A2/python_cpp/MlyBlog/node_modules/.pnpm/astro@7.0.7_@astrojs+markdown-remark@7.2.1_@emnapi+core@1.11.1_@emnapi+runtime@1.11.1_@types+_lfpp6vdjdxmryukgqzqgxi3rxq/node_modules/astro/dist/assets/fonts/core/optimize-fallbacks.js:56:21)
+    at async PluginContextImpl.buildStart (file:///D:/%E6%A1%8C%E9%9D%A2/python_cpp/MlyBlog/node_modules/.pnpm/astro@7.0.7_@astrojs+markdown-remark@7.2.1_@emnapi+core@1.11.1_@emnapi+runtime@1.11.1_@types+_lfpp6vdjdxmryukgqzqgxi3rxq/node_modules/astro/dist/assets/fonts/vite-plugin-fonts.js:145:36)
+ ELIFECYCLE  Command failed with exit code 1.
