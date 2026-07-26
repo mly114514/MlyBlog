@@ -3,8 +3,10 @@ title: hello
 published: 2026-07-19
 description: 你好
 image: ./hello-apple.jpg
-tags: [hello]
-draft: false
+tags:
+  - hello
+  - 前言
+category: 前言
 ---
 
 你好，屏幕对面的你
