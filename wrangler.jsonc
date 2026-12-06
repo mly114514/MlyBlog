@@ -1,6 +1,6 @@
 {
 	"name": "MlyBlog",
-	"compatibility_date": "2026-07-25",
+	"compatibility_date": "2026-12-06",
 	"compatibility_flags": ["nodejs_compat"],
 	"assets": {
 		"directory": "./dist"
