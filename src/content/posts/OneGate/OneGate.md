@@ -45,7 +45,7 @@ python app.py
 
 页面位于 `http://localhost:37841` 。（不要在意这个诡异的端口号，我自己都搞不懂为什么当时要写这个）
 
-项目包下载：[OneGate-项目包.zip](./OneGate-项目包.zip)，解压后运行 `python app.py`。
+项目包下载：[OneGate-项目包.zip](/downloads/OneGate-项目包.zip)，解压后运行 `python app.py`。
 
 **格式**：
 
